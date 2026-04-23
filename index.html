@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Planner Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>✨ Daily Planner</h1>
+  </header>
+
+  <div class="grid">
+
+    <!-- LEFT -->
+    <div class="card">
+      <h2>Schedule</h2>
+
+      <div class="time-settings">
+        <input type="number" id="startTime" placeholder="Start">
+        <input type="number" id="endTime" placeholder="End">
+        <button onclick="updateSchedule()">Set</button>
+      </div>
+
+      <div id="scheduleList"></div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+      <!-- PROGRESS -->
+      <div class="card">
+        <h2>Progress</h2>
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+        <p id="progressText">0%</p>
+        <p id="completeMsg">🎉 All Done!</p>
+      </div>
+
+      <!-- TODO -->
+      <div class="card">
+        <h2>To-Do</h2>
+
+        <div class="task-input">
+          <input type="text" id="taskInput" placeholder="Add task...">
+          <button onclick="addTask()">+</button>
+        </div>
+
+        <ul id="taskList"></ul>
+      </div>
+
+      <!-- NOTES -->
+      <div class="card">
+        <h2>Notes</h2>
+        <textarea id="notesInput"></textarea>
+      </div>
+
+    </div>
+
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
